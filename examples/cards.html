@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>一份工作的普通一天 · 火塘职业探索卡</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f7f4ee;color:#2e261f;font:16px/1.68 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+main{width:min(690px,100%);margin:0 auto;padding:32px 18px}
+header,nav,.role,section,footer{display:flex;align-items:center}
+header,footer{justify-content:space-between;color:#706358;font-size:13px}
+header strong{display:flex;align-items:center;gap:8px;font-size:17px;color:#332a21}
+header svg,.role,.title svg{color:#b5391b}
+nav{gap:6px;margin:22px 0 14px;padding:4px;background:#ebe5da;border-radius:16px}
+label{flex:1;cursor:pointer;text-align:center;font-size:15px;padding:9px 0;border-radius:12px;color:#594d42}
+input{position:absolute;opacity:0;width:1px;height:1px}
+article{display:none;background:white;padding:36px 38px 28px;border:1px solid #e5dbcd;border-radius:24px;box-shadow:0 10px 28px #6747190a}
+#c0:checked~#p0{display:block}
+#c0:checked~nav label[for=c0]{background:#fff;color:#a73118;font-weight:650;box-shadow:0 1px 5px #65452b14}
+#c0:focus-visible~nav label[for=c0]{outline:3px solid #9a3418}
+#c1:checked~#p1{display:block}
+#c1:checked~nav label[for=c1]{background:#fff;color:#a73118;font-weight:650;box-shadow:0 1px 5px #65452b14}
+#c1:focus-visible~nav label[for=c1]{outline:3px solid #9a3418}
+#c2:checked~#p2{display:block}
+#c2:checked~nav label[for=c2]{background:#fff;color:#a73118;font-weight:650;box-shadow:0 1px 5px #65452b14}
+#c2:focus-visible~nav label[for=c2]{outline:3px solid #9a3418}
+.role{font-size:14px;font-weight:650;letter-spacing:.05em;gap:11px}
+.role::before{content:"";width:22px;height:2px;background:currentColor}
+.title svg{float:right;margin:0 0 8px 10px}
+h1{font:700 clamp(25px,4vw,32px)/1.42 "Songti SC",STSong,serif;margin:14px 0 10px;letter-spacing:-.02em;text-wrap:balance}
+p{margin:0;text-wrap:pretty}
+.intro{color:#55473d}
+section{align-items:flex-start;border-top:1px solid #eee6db;padding:14px 0;gap:14px}
+section:first-of-type{margin-top:22px}
+h2{font-size:15px;flex:0 0 106px;margin:1px 0}
+section p{font-size:15px;color:#574b43}
+aside{margin:10px 0 20px;padding:18px 20px;background:#fbf4e7;border-radius:14px}
+aside b{font-size:13px;color:#9a4526}
+aside p{margin-top:4px;font-weight:500}
+small,footer,details{color:#706358;font-size:13px}
+summary{cursor:pointer;color:#9a361d;width:fit-content;padding:10px 0}
+a{color:#92371e;text-underline-offset:3px}
+details p{margin-bottom:8px}footer{padding:14px 5px}
+@media(max-width:540px){main{padding:14px 12px}article{padding:19px 18px 10px;border-radius:18px}nav{margin:12px 0}section{display:block;padding:10px 0}section:first-of-type{margin-top:15px}h1{clear:both;font-size:clamp(21px,6.15vw,27px);margin:13px 0 8px}small{display:block;text-wrap:balance}h2{margin:0 0 3px}.intro{font-size:15px}.title svg{width:34px;height:34px}aside{padding:12px 14px;margin:6px 0 14px;font-size:15px}label{font-size:14px}footer{font-size:12px}}
+@media print{body{background:white}main{padding:0}nav,footer{display:none}article{border:none;padding:18px 0;box-shadow:none}details p{display:block}}
+</style>
+</head>
+<body>
+<main>
+<header><strong><svg aria-hidden="true" width="27" height="27" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M26 4c4 14-8 14-4 23 4-1 7-4 9-10 14 12 6 26-7 26C8 43 5 26 14 19c0 4 1 6 3 7C13 14 25 13 26 4z" fill="currentColor"/><path d="M24 30c0 5-5 5-4 9 1 5 9 4 9-1q0-4-5-8" fill="#fff" stroke="none"/></svg>火塘 · 职业探索</strong><span>职业卡样例　0.1</span></header>
+<input type="radio" name="career" id="c0" checked>
+<input type="radio" name="career" id="c1">
+<input type="radio" name="career" id="c2">
+<nav aria-label="切换职业样例"><label for="c0">咖啡师</label><label for="c1">外卖骑手</label><label for="c2">后端开发</label></nav>
+<article id="p0">
+<div class="title"><svg aria-hidden="true" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 17h27v9a12 12 0 0 1-12 12h-3A12 12 0 0 1 8 26z" fill="#fff"/><path d="M35 19h3a5 5 0 0 1 0 10h-3M6 41h35M16 12c-5-5 4-5-1-10M25 12c-5-5 4-5-1-10"/></svg><div class="role">咖啡师 · 周末兼职</div><h1>周末能只上半天班吗？</h1></div>
+<p class="intro">“排班灵活”不一定能固定上半天。北京延庆这份兼职也要求能轮班，先问一班最少几小时。</p>
+<section><h2>一班要做什么</h2><p>做饮品和轻食、接待顾客，还要每天清洁门店，清洗和维护设备。</p></section>
+<section><h2>时薪怎么算</h2><p>带训期 19 元/小时，带训期在 80 小时内。带训后标价分 27、29、30 元/小时三档。</p></section>
+<section><h2>容易看漏</h2><p>这是服务商岗位。公告没写升档条件，别按最高档估收入。</p></section>
+<aside><b>可以这样问店长</b><p>“周六上午能固定排四个小时吗？带训也能安排在这个时段吗？”</p></aside>
+<small>北京延庆 · 服务商历史招聘样本 · 2026-12-14 查阅</small>
+<details><summary>查阅依据（1）</summary>
+<p><a href="http://www.bjyq.gov.cn/yanqing/mlyq/msfw/ldjy19/2007794/yq23328259/" target="_blank" rel="noreferrer noopener">北京市延庆区政府网站 · 瑞幸咖啡招聘简介 ↗</a><br>2025-03-24 发布 · 咖啡师（社会兼职）职责、要求及薪酬福利</p>
+</details>
+</article>
+<article id="p1">
+<div class="title"><svg aria-hidden="true" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="36" r="6" fill="#fff"/><circle cx="38" cy="36" r="6" fill="#fff"/><path d="M10 36h13l8-14 6 14M31 22l-3-11h-6M10 36l7-11h-6m6 0 6 11M4 10h15v11H4zm0 4h15M35 13h5"/></svg><div class="role">外卖骑手 · 众包与专送</div><h1>想自己排班，怎么选？</h1></div>
+<p class="intro">按美团配送的说明，时间不固定可以先看众包，但要考虑自备交通工具的成本。</p>
+<section><h2>谁排时间</h2><p>众包可以自己安排接单和配送时长。专送遵循当地合作商站点的配送安排。</p></section>
+<section><h2>车由谁出</h2><p>众包要自备交通工具。专送是否配车，需要和意向站点确认。</p></section>
+<section><h2>每单多少钱</h2><p>品类、距离等会影响配送费。说明没列固定单价，无法推算一天的净收入。</p></section>
+<aside><b>决定之前可以先问</b><p>“我只跑晚饭这两个小时，需要固定出勤吗？车、电池和换电分别由谁承担？”</p></aside>
+<small>平台招募说明 · 未注明发布日期 · 2026-12-14 查阅</small>
+<details><summary>查阅依据（1）</summary>
+<p><a href="https://peisong.meituan.com/rider" target="_blank" rel="noreferrer noopener">美团配送 · 骑手招募常见问题 ↗</a><br>查看配送时间、是否配车、订单配送费三项</p>
+</details>
+</article>
+<article id="p2">
+<div class="title"><svg aria-hidden="true" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="40" height="32" rx="5" fill="#fff"/><path d="M5 16h38M11 12h1m4 0h1M12 23l5 5-5 5m10 0h12"/></svg><div class="role">后端开发工程师 · 岗位分工</div><h1>写完接口就收工吗？</h1></div>
+<p class="intro">做系统对接，还得跟另一端一起测。团队参与上线维护时，你也可能需要跟进故障。</p>
+<section><h2>对接时做什么</h2><p>让两个系统按约定传递信息，测试对方收到的内容能不能用。</p></section>
+<section><h2>维护时做什么</h2><p>按团队约定协助定位和修复故障。单凭这一条，判断不了是否要轮值夜班。</p></section>
+<section><h2>怎么读要求</h2><p>软件开发框架能帮你认出工作内容。具体用什么语言、谁来值班，要问目标团队。</p></section>
+<aside><b>给自己十分钟</b><p>画出“提交订单”的请求和返回结果。顾客连点两次，怎么确认只生成了一张订单？</p></aside>
+<small>软件开发任务参照 · 2026-11-13 查阅</small>
+<details><summary>查阅依据（2）</summary>
+<p><a href="https://srsj.cngy.gov.cn/Files/UploadFile/SiteFile/20160720104022026/2026/04/14/8a8384d8e7d34d90b1a8e191a4f585cb.pdf#page=49" target="_blank" rel="noreferrer noopener">《职业分类大典》2022 年版 ↗</a><br>计算机软件工程技术人员 · 印刷页 42，任务 4、6</p>
+<p><a href="https://understand-digital-data-roles-skills.service.gov.uk/role/software-developer/" target="_blank" rel="noreferrer noopener">英国政府 · Software developer ↗</a><br>Developer 的 Systems integration 与 Service support</p>
+</details>
+</article>
+<footer><span>样例按历史资料整理</span><span>申请前请再核对最新条件</span></footer>
+</main>
+</body>
+</html>
