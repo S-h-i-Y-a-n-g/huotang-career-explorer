@@ -1,0 +1,137 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "火塘职业探索卡 · 公开事实导出 0.1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "career",
+    "sources"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "0.1"
+    },
+    "career": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/source"
+      }
+    }
+  },
+  "$defs": {
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "title",
+        "publisher",
+        "url",
+        "publishedAt",
+        "accessedAt",
+        "type",
+        "scope",
+        "facts"
+      ],
+      "properties": {
+        "title": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "publisher": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://[^\\s/@?#]+(?:[/?#][^\\s]*)?$"
+        },
+        "publishedAt": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "accessedAt": {
+          "type": "string",
+          "format": "date"
+        },
+        "type": {
+          "enum": [
+            "岗位样本",
+            "委托说明",
+            "企业规则",
+            "职业标准",
+            "公开统计",
+            "个人自述",
+            "其他公开资料"
+          ]
+        },
+        "scope": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "facts": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/fact"
+          }
+        }
+      }
+    },
+    "fact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "topic",
+        "text",
+        "locator",
+        "use"
+      ],
+      "properties": {
+        "topic": {
+          "enum": [
+            "任务",
+            "要求",
+            "工作安排",
+            "收入",
+            "成本",
+            "体验",
+            "发展",
+            "趋势",
+            "其他"
+          ]
+        },
+        "text": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "locator": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "use": {
+          "enum": [
+            "直接说明",
+            "关系旁证",
+            "共用条款"
+          ]
+        }
+      }
+    }
+  }
+}
