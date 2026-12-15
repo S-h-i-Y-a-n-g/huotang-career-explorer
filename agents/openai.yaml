@@ -1,0 +1,4 @@
+interface:
+  display_name: "火塘 · 职业探索"
+  short_description: "用真实工作样本了解日常、排班和收入，比较不同职业，找到下一步"
+  default_prompt: "用 $huotang-career-explorer 帮我看看咖啡师兼职每天做什么，面试排班前最该问什么。"
